@@ -2,7 +2,7 @@
 ## namespace
  - I was kinda bored when i made this so i decided to put the functions into `namespace auton`
 ## Modes
- - `Half1()` and Half1Discs()
+ - `Half1()` and `Half1Discs()`
    * `Half1()` expects the robot to be set up so that roller roller faces the roller, i.e. the "short" autonomous
    * `Half1Discs()` continues `Half1()` to attempt to make discs
  - `Half2()`
